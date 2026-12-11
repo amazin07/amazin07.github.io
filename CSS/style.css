@@ -1,16 +1,21 @@
+/*
+    Shared styles for every page.
+    --accent is decorative (borders, hovers); --accent-strong is the
+    text-safe version of the same hue for the current theme.
+*/
 :root {
     color-scheme: light;
     --bg: rgb(255, 255, 255);
     --surface: rgb(255, 255, 255);
-    --surface-alt: rgb(245, 242, 250);
-    --text: rgb(0, 0, 0);
-    --muted: rgb(80, 80, 80);
-    --nav-text: rgb(165, 165, 165);
+    --surface-alt: rgb(247, 245, 251);
+    --text: rgb(24, 24, 28);
+    --muted: rgb(82, 82, 92);
+    --nav-text: rgb(118, 118, 128);
     --accent: rgb(190, 166, 208);
-    --accent-soft: rgb(240, 235, 250);
-    --border: rgb(220, 220, 220);
-    --shadow: rgba(190, 166, 208, 0.2);
-    --social-icon-filter: none;
+    --accent-strong: rgb(118, 88, 146);
+    --accent-soft: rgb(244, 239, 250);
+    --border: rgb(224, 222, 230);
+    --shadow: rgba(190, 166, 208, 0.22);
 }
 
 [data-theme="dark"] {
@@ -20,105 +25,154 @@
     --surface-alt: rgb(38, 38, 46);
     --text: rgb(245, 245, 245);
     --muted: rgb(190, 190, 200);
-    --nav-text: rgb(180, 180, 190);
+    --nav-text: rgb(170, 170, 182);
     --accent: rgb(210, 185, 225);
+    --accent-strong: rgb(224, 198, 240);
     --accent-soft: rgb(44, 40, 54);
     --border: rgb(62, 62, 72);
     --shadow: rgba(0, 0, 0, 0.35);
-    --social-icon-filter: brightness(0) invert(1);
 }
 
-body.page-projects {
-    --accent: rgb(190, 166, 208);
-    --accent-soft: rgb(240, 235, 250);
-}
-
+/* Each page keeps its own accent hue. */
 body.page-research {
     --accent: rgb(136, 168, 228);
-    --accent-soft: rgb(232, 240, 252);
+    --accent-strong: rgb(52, 92, 168);
+    --accent-soft: rgb(234, 241, 252);
+    --shadow: rgba(136, 168, 228, 0.22);
 }
 
-[data-theme="dark"] body.page-projects {
-    --accent: rgb(224, 198, 240);
-    --accent-soft: rgb(44, 40, 54);
+body.page-experience {
+    --accent: rgb(128, 196, 180);
+    --accent-strong: rgb(30, 112, 96);
+    --accent-soft: rgb(232, 246, 242);
+    --shadow: rgba(128, 196, 180, 0.22);
+}
+
+body.page-awards {
+    --accent: rgb(232, 184, 120);
+    --accent-strong: rgb(146, 92, 18);
+    --accent-soft: rgb(252, 243, 229);
+    --shadow: rgba(232, 184, 120, 0.24);
 }
 
 [data-theme="dark"] body.page-research {
     --accent: rgb(150, 190, 255);
+    --accent-strong: rgb(170, 204, 255);
     --accent-soft: rgb(32, 40, 58);
+    --shadow: rgba(0, 0, 0, 0.35);
 }
 
-body{
-    margin: 0px; 
+[data-theme="dark"] body.page-experience {
+    --accent: rgb(140, 210, 192);
+    --accent-strong: rgb(160, 226, 208);
+    --accent-soft: rgb(28, 46, 42);
+    --shadow: rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] body.page-awards {
+    --accent: rgb(236, 196, 140);
+    --accent-strong: rgb(244, 210, 160);
+    --accent-soft: rgb(52, 42, 28);
+    --shadow: rgba(0, 0, 0, 0.35);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
     background-color: var(--bg);
     color: var(--text);
-    font-family: "comfortaa";
+    font-family: "Comfortaa", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
     transition: background-color 0.25s ease, color 0.25s ease;
 }
-/*End of body start of home button*/
-.homeButton {
-    position: absolute;
-    top: 5px;
-    left: 5px;
-    background-color: var(--bg);
-    border: none;
+
+a {
+    color: var(--accent-strong);
 }
-.homeButton a{
-    text-decoration: none;
-    color: var(--nav-text);
-    font-family: "chelsea market";
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* Header: name, page links, theme switch */
+.site-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    padding: 6px 14px;
+}
+
+.site-name {
+    margin-right: auto;
+    padding: 12px 6px;
+    font-family: "Chelsea Market", "Comfortaa", sans-serif;
     font-size: 25px;
-    padding: 15px;
-    display: block;
-    text-align: center;
-}
-.homeButton .selected-navpage{
-    color: var(--text);
-}
-.homeButton a:hover{
-    color: var(--accent);
-}
-/*End of home button start of navbar*/
-.navbar ul{
-    list-style-type: none;
-    background-color: var(--bg);
-    padding: 0px;
-    margin: 0px;
-    overflow: hidden;
-}
-.navbar a{
     color: var(--nav-text);
     text-decoration: none;
-    font-family: "caveat";
-    font-size: 20px;
-    padding: 15px;
+    transition: color 0.2s ease;
+}
+
+.site-name:hover {
+    color: var(--accent-strong);
+}
+
+.navbar {
+    margin-left: auto;
+}
+
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
     display: block;
-    text-align: center;
+    padding: 12px;
+    font-family: "Caveat", "Comfortaa", cursive;
+    font-size: 23px;
+    line-height: 1;
+    color: var(--nav-text);
+    text-decoration: none;
+    transition: color 0.2s ease;
 }
-.navbar li{
-    float: right;
+
+.navbar a:hover {
+    color: var(--accent-strong);
 }
-.navbar a:hover{
-    color: var(--accent);
-}
-.navbar .selected-navpage{
+
+.navbar .selected-navpage {
     color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
 }
 
 .theme-toggle {
-    position: fixed;
-    top: 58px;
-    right: 12px;
-    z-index: 20;
-    width: 44px;
-    height: 44px;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    padding: 0;
     border: 1px solid var(--border);
     border-radius: 999px;
     background: var(--surface);
     color: var(--text);
     cursor: pointer;
     box-shadow: 0 4px 12px var(--shadow);
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    transition: transform 0.2s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .theme-toggle:hover {
@@ -127,6 +181,297 @@ body{
 
 .theme-toggle span {
     display: inline-block;
-    font-size: 20px;
+    font-size: 18px;
     line-height: 1;
+}
+
+/* Page body */
+.container {
+    width: min(820px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 28px 0 88px;
+}
+
+.page-title {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.page-intro {
+    margin: 14px 0 0;
+    max-width: 62ch;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--muted);
+}
+
+.section {
+    margin-top: 46px;
+}
+
+.section-title {
+    margin: 0 0 14px;
+    font-family: "Caveat", "Comfortaa", cursive;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--accent-strong);
+}
+
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card {
+    padding: 22px 24px;
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--accent);
+    border-radius: 12px;
+    background: var(--surface);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 14px var(--shadow);
+}
+
+.card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 16px;
+}
+
+.card-head h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.card-date {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--accent-strong);
+    white-space: nowrap;
+}
+
+.card-sub {
+    margin: 6px 0 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+.badge {
+    display: inline-block;
+    margin: 12px 0 0;
+    padding: 5px 12px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.card p.card-text,
+.card ul.card-points {
+    margin: 12px 0 0;
+    font-size: 15.5px;
+    line-height: 1.75;
+    color: var(--muted);
+}
+
+.card ul.card-points {
+    padding-left: 20px;
+}
+
+.card ul.card-points li + li {
+    margin-top: 6px;
+}
+
+.card-text a,
+.card-points a {
+    text-underline-offset: 3px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tags li {
+    padding: 3px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.links a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    background-color: var(--accent-soft);
+    color: var(--accent-strong);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.links a:hover {
+    border-color: var(--accent-strong);
+    background-color: var(--accent-strong);
+    color: var(--bg);
+}
+
+/* Coursework and skills */
+.course-list {
+    margin: 12px 0 0;
+    padding-left: 20px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.course-list li + li {
+    margin-top: 2px;
+}
+
+.label {
+    margin: 16px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.skill-list {
+    margin: 0;
+    padding: 0;
+}
+
+.skill-list div + div {
+    margin-top: 12px;
+}
+
+.skill-list dt {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.skill-list dd {
+    margin: 4px 0 0;
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* Awards */
+.award-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.award {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 20px;
+    padding: 18px 22px;
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--accent);
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.award-name {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.award-result {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--accent-strong);
+}
+
+.award-note {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--muted);
+}
+
+@media screen and (max-width: 640px) {
+    .site-header .navbar {
+        order: 3;
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+
+    .navbar a {
+        padding: 10px 8px;
+        font-size: 20px;
+    }
+
+    .page-home .navbar ul {
+        justify-content: center;
+    }
+
+    .site-name {
+        font-size: 22px;
+    }
+
+    .container {
+        padding-top: 16px;
+    }
+
+    .page-title {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 18px 18px;
+    }
+
+    .card-date {
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
 }
