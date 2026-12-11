@@ -1,49 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta name="viewport" content="width=device_width, initial-scale.0">
         <meta charset="UTF-8">
-        <title>Andrei - Research</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Research | Andrei Mazin</title>
+        <meta name="description" content="Andrei Mazin's research: computational tools for Khovanov-Rozansky homology of knots, and machine learning for crash severity.">
         <script>
             document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
         </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="CSS/style.css">
-        <link rel="stylesheet" href="CSS/research.css">
-        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <script src="JS/research.js"></script>
         <script src="JS/theme.js" defer></script>
     </head>
     <body class="page-research">
-        <nav class="navbar">
-            <ul>
-                <li><a href="research.html" class="selected-navpage">Research</a></li>
-                <li><a href="employment.html">Employment</a></li>
-                <li><a href="projects.html">Projects</a></li>
-            </ul>
-        </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
-        <button class = "homeButton"><a href="index.html">Andrei Mazin</a></button>
-        <div class="container">
-            <div class="research-intro">
-                <p>My research interests focus on machine learning, computer vision, and their applications to real-world problems.</p>
-            </div>
-            <div class="research">
-                <div class="research-item">
-                    <div class="research-header" onclick="toggleResearch(this)">
-                        <h2>AI Research Lab - K-State University</h2>
-                        <span class="toggle-arrow">▼</span>
-                    </div>
-                    <div class="research-details">
-                        <p>Contributing to cutting-edge AI research projects, working with machine learning models and data analysis to develop intelligent systems and solutions.</p>
-                        <div class="research-links">
-                            <a href="https://www.ksu.edu/" target="_blank">K-State</a>
+        <header class="site-header">
+            <a class="site-name" href="index.html">Andrei Mazin</a>
+            <nav class="navbar" aria-label="Main">
+                <ul>
+                    <li><a href="research.html" class="selected-navpage" aria-current="page">Research</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="awards.html">Awards</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
+        </header>
+        <main class="container">
+            <h1 class="page-title">Research</h1>
+            <p class="page-intro">I work on computational problems in pure mathematics and on applied machine learning.</p>
+
+            <section class="section" aria-label="Research projects">
+                <div class="card-list">
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Computational Knot Theory</h3>
+                            <span class="card-date">May 2026 – Present</span>
                         </div>
-                    </div>
+                        <p class="card-sub">Undergraduate Mathematics Researcher</p>
+                        <p class="card-text">Khovanov–Rozansky homology is a knot invariant that the Hogancamp–Mellit recursion computes for torus knots. I build the computational tools that push that recursion to knots beyond the shortcut torus case, where it is not yet known how far the method reaches.</p>
+                        <ul class="card-points">
+                            <li>Wrote a Python and SageMath solver that computes the polynomial for a given knot by searching over the order in which the recursion rules are applied, backtracking when a branch gets stuck.</li>
+                            <li>Ran it in resumable batches over two sets of 400 test cases. It fully solved 390 and 389 of them (about 97%), and I wrote up where and why the remaining cases fail.</li>
+                            <li>The tools are credited in the Fields Institute talk <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Recursive computations for Khovanov–Rozansky homology beyond the torus case</a> (Algebraic Combinatorics Seminar, September 2026), given by Mikhail Mazin and based on a joint paper with Carmen Caprau, Nicolle Gonzales, and Matt Hogancamp.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tools">
+                            <li>Python</li>
+                            <li>SageMath</li>
+                            <li>Jupyter</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Fields Institute talk</a>
+                            <a href="https://github.com/mmazin82/knots" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Machine Learning for Crash Severity</h3>
+                            <span class="card-date">Spring 2024 – Spring 2025</span>
+                        </div>
+                        <p class="card-sub">Undergraduate AI Researcher, Kansas State University</p>
+                        <p class="card-text">Worked in an AI research group at Kansas State while in high school. Co-authored a machine learning paper on crash severity, accepted to the ASCE 2026 Transportation Conference.</p>
+                        <ul class="tags" aria-label="Areas">
+                            <li>Machine learning</li>
+                            <li>Transportation safety</li>
+                        </ul>
+                    </article>
                 </div>
-            </div>
-        </div>
+            </section>
+        </main>
     </body>
 </html>
