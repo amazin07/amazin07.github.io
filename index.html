@@ -1,43 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta name="viewport" content="width=device_width, initial-scale.0">
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Andrei Mazin</title>
+        <meta name="description" content="Andrei Mazin is a University of Toronto student studying Mathematics and Computer Science, working on computational knot theory and machine learning.">
         <script>
             document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
         </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="CSS/style.css">
         <link rel="stylesheet" href="CSS/index.css">
-        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
         <script src="JS/theme.js" defer></script>
     </head>
     <body class="page-home">
-        <nav class="navbar">
-            <ul>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="employment.html">Employment</a></li>
-                <li><a href="projects.html">Projects</a></li>
-            </ul>
-        </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
+        <header class="site-header">
+            <nav class="navbar" aria-label="Main">
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="awards.html">Awards</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
+        </header>
         <main class="home-shell">
             <p class="eyebrow">Andrei Mazin</p>
             <h1>University of Toronto student studying Mathematics and Computer Science.</h1>
-            <p class="home-copy">I am interested in machine learning, data, and fun problems.</p>
+            <p class="home-copy">I do research in computational knot theory, build things at hackathons, and like machine learning, data, and fun problems.</p>
 
             <div class="home-links">
                 <a href="https://github.com/amazin07" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/andrei-mazin-92511a384/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://devpost.com/andreimazin07" target="_blank" rel="noopener noreferrer">Devpost</a>
                 <a href="resume.pdf" target="_blank">Resume</a>
             </div>
 
-            <div class="home-note">
-                <p><a href="projects.html">Projects</a> · <a href="research.html">Research</a> · <a href="employment.html">Employment</a></p>
-            </div>
+            <ul class="home-highlights">
+                <li>
+                    <a href="research.html">
+                        <span class="highlight-label">Research</span>
+                        <span>Built the computational tools credited in a Fields Institute talk on Khovanov–Rozansky homology of knots, and co-authored a machine learning paper accepted to ASCE 2026.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="experience.html">
+                        <span class="highlight-label">Experience</span>
+                        <span>Second year at UofT. Before that, an AI researcher and mathematics grader at Kansas State while in high school.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="projects.html">
+                        <span class="highlight-label">Projects</span>
+                        <span>Seven team builds, from a paper trading app to a Toronto bike route planner and an ASL app whose demo reached nearly 200,000 views.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="awards.html">
+                        <span class="highlight-label">Awards</span>
+                        <span>1st in Combinatorics at the 2026 Caltech Mathathon, two wins at K-State's Parker competition, and four hackathon and case-competition prizes.</span>
+                    </a>
+                </li>
+            </ul>
         </main>
     </body>
 </html>
