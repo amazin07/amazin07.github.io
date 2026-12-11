@@ -6,6 +6,7 @@
         <title>Experience | Andrei Mazin</title>
         <meta name="description" content="Andrei Mazin's education, coursework, research and work experience, and skills.">
         <script>
+            document.documentElement.classList.add('js');
             document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
         </script>
@@ -14,6 +15,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="CSS/style.css">
         <script src="JS/theme.js" defer></script>
+        <script src="JS/more.js" defer></script>
     </head>
     <body class="page-experience">
         <header class="site-header">
@@ -73,17 +75,23 @@
                             <span class="card-date">Sep 2025 – Present</span>
                         </div>
                         <p class="card-sub">Mathematics and Computer Science, Year 2</p>
-                        <p class="label">Coursework</p>
-                        <ul class="course-list">
-                            <li>MAT157, MAT257: Analysis I and II</li>
-                            <li>MAT240, MAT247: Algebra I and II</li>
-                            <li>MAT327: Introduction to Topology</li>
-                            <li>MAT344: Introduction to Combinatorics</li>
-                            <li>STA257: Probability and Statistics I</li>
-                            <li>CSC148: Introduction to Computer Science</li>
-                            <li>CSC207: Software Design</li>
-                            <li>CSC240: Enriched Introduction to the Theory of Computation</li>
-                        </ul>
+                        <div class="card-actions card-actions--start">
+                            <button class="more-toggle" type="button" data-more-toggle data-more-label="See coursework" data-less-label="Hide coursework" aria-expanded="false" aria-controls="more-uoft-courses"><span class="more-toggle-label">See coursework</span></button>
+                        </div>
+                        <div class="more" id="more-uoft-courses">
+                            <div class="more-inner">
+                                <ul class="course-list">
+                                    <li>MAT157, MAT257: Analysis I and II</li>
+                                    <li>MAT240, MAT247: Algebra I and II</li>
+                                    <li>MAT327: Introduction to Topology</li>
+                                    <li>MAT344: Introduction to Combinatorics</li>
+                                    <li>STA257: Probability and Statistics I</li>
+                                    <li>CSC148: Introduction to Computer Science</li>
+                                    <li>CSC207: Software Design</li>
+                                    <li>CSC240: Enriched Introduction to the Theory of Computation</li>
+                                </ul>
+                            </div>
+                        </div>
                     </article>
 
                     <article class="card">
@@ -92,17 +100,23 @@
                             <span class="card-date">Graduated Spring 2025</span>
                         </div>
                         <p class="card-sub">Manhattan, Kansas, with dual-enrollment courses at Kansas State University</p>
-                        <p class="label">Kansas State coursework</p>
-                        <ul class="course-list">
-                            <li>CIS 532: Introduction to Deep Learning</li>
-                            <li>CIS 575: Introduction to Algorithm Analysis</li>
-                            <li>CIS 300: Data and Program Structures</li>
-                            <li>CIS 301: Logical Foundations of Programming</li>
-                            <li>MATH 350, 351: Honors Calculus 3 and Linear Algebra</li>
-                            <li>MATH 510: Discrete Mathematics</li>
-                            <li>MATH 723: Complex Functions</li>
-                            <li>MATH 770: Topology/Geometry I</li>
-                        </ul>
+                        <div class="card-actions card-actions--start">
+                            <button class="more-toggle" type="button" data-more-toggle data-more-label="See coursework" data-less-label="Hide coursework" aria-expanded="false" aria-controls="more-kstate-courses"><span class="more-toggle-label">See coursework</span></button>
+                        </div>
+                        <div class="more" id="more-kstate-courses">
+                            <div class="more-inner">
+                                <ul class="course-list">
+                                    <li>CIS 532: Introduction to Deep Learning</li>
+                                    <li>CIS 575: Introduction to Algorithm Analysis</li>
+                                    <li>CIS 300: Data and Program Structures</li>
+                                    <li>CIS 301: Logical Foundations of Programming</li>
+                                    <li>MATH 350, 351: Honors Calculus 3 and Linear Algebra</li>
+                                    <li>MATH 510: Discrete Mathematics</li>
+                                    <li>MATH 723: Complex Functions</li>
+                                    <li>MATH 770: Topology/Geometry I</li>
+                                </ul>
+                            </div>
+                        </div>
                     </article>
                 </div>
             </section>

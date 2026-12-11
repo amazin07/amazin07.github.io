@@ -6,6 +6,7 @@
         <title>Research | Andrei Mazin</title>
         <meta name="description" content="Andrei Mazin's research: computational tools for Khovanov-Rozansky homology of knots, and machine learning for crash severity.">
         <script>
+            document.documentElement.classList.add('js');
             document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
         </script>
@@ -14,6 +15,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="CSS/style.css">
         <script src="JS/theme.js" defer></script>
+        <script src="JS/more.js" defer></script>
     </head>
     <body class="page-research">
         <header class="site-header">
@@ -40,20 +42,28 @@
                             <span class="card-date">May 2026 – Present</span>
                         </div>
                         <p class="card-sub">Undergraduate Mathematics Researcher</p>
-                        <p class="card-text">Khovanov–Rozansky homology is a knot invariant that the Hogancamp–Mellit recursion computes for torus knots. I build the computational tools that push that recursion to knots beyond the shortcut torus case, where it is not yet known how far the method reaches.</p>
-                        <ul class="card-points">
-                            <li>Wrote a Python and SageMath solver that computes the polynomial for a given knot by searching over the order in which the recursion rules are applied, backtracking when a branch gets stuck.</li>
-                            <li>Ran it in resumable batches over two sets of 400 test cases. It fully solved 390 and 389 of them (about 97%), and I wrote up where and why the remaining cases fail.</li>
-                            <li>The tools are credited in the Fields Institute talk <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Recursive computations for Khovanov–Rozansky homology beyond the torus case</a> (Algebraic Combinatorics Seminar, September 2026), given by Mikhail Mazin and based on a joint paper with Carmen Caprau, Nicolle Gonzales, and Matt Hogancamp.</li>
-                        </ul>
-                        <ul class="tags" aria-label="Tools">
-                            <li>Python</li>
-                            <li>SageMath</li>
-                            <li>Jupyter</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Fields Institute talk</a>
-                            <a href="https://github.com/mmazin82/knots" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+                        <p class="card-text">I build the computational tools that push the Hogancamp–Mellit recursion for Khovanov–Rozansky homology to knots beyond the shortcut torus case. They are credited in a Fields Institute seminar talk.</p>
+                        <div class="card-actions">
+                            <div class="links">
+                                <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Fields Institute talk</a>
+                                <a href="https://github.com/mmazin82/knots" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+                            </div>
+                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-knots"><span class="more-toggle-label">See more</span></button>
+                        </div>
+                        <div class="more" id="more-knots">
+                            <div class="more-inner">
+                                <p class="card-text">Khovanov–Rozansky homology is a knot invariant that the Hogancamp–Mellit recursion computes for torus knots. It is not yet known how far the same method reaches beyond them.</p>
+                                <ul class="card-points">
+                                    <li>Wrote a Python and SageMath solver that computes the polynomial for a given knot by searching over the order in which the recursion rules are applied, backtracking when a branch gets stuck.</li>
+                                    <li>Ran it in resumable batches over two sets of 400 test cases. It fully solved 390 and 389 of them (about 97%), and I wrote up where and why the remaining cases fail.</li>
+                                    <li>The tools are credited in the Fields Institute talk <a href="https://www.fields.utoronto.ca/talks/Recursive-computations-Khovanov-Rozansky-homology-beyond-torus-case" target="_blank" rel="noopener noreferrer">Recursive computations for Khovanov–Rozansky homology beyond the torus case</a> (Algebraic Combinatorics Seminar, September 2026), given by Mikhail Mazin and based on a joint paper with Carmen Caprau, Nicolle Gonzales, and Matt Hogancamp.</li>
+                                </ul>
+                                <ul class="tags" aria-label="Tools">
+                                    <li>Python</li>
+                                    <li>SageMath</li>
+                                    <li>Jupyter</li>
+                                </ul>
+                            </div>
                         </div>
                     </article>
 

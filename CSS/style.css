@@ -346,6 +346,102 @@ button:focus-visible {
     color: var(--bg);
 }
 
+/*
+    "See more": a button that opens the region right below it.
+    Without JavaScript the region is simply shown and the button hidden.
+*/
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-top: 16px;
+}
+
+.card-actions .links {
+    margin-top: 0;
+}
+
+.more-toggle {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    margin-left: auto;
+    padding: 0 4px;
+    border: 0;
+    background: none;
+    color: var(--accent-strong);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.js .more-toggle {
+    display: inline-flex;
+}
+
+.card-actions--start .more-toggle {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.more-toggle::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.25s ease;
+}
+
+.more-toggle[aria-expanded="true"]::after {
+    transform: translateY(2px) rotate(-135deg);
+}
+
+.more-toggle:hover .more-toggle-label {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.js .more {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+}
+
+.js .more.is-open {
+    grid-template-rows: 1fr;
+}
+
+.more-inner {
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* Closed regions stay out of the tab order and the accessibility tree. */
+.js .more:not(.is-open) .more-inner {
+    visibility: hidden;
+    transition: visibility 0s 0.3s;
+}
+
+@media print {
+    .more-toggle {
+        display: none !important;
+    }
+
+    .js .more {
+        grid-template-rows: 1fr;
+    }
+
+    .js .more:not(.is-open) .more-inner {
+        visibility: visible;
+    }
+}
+
 /* Coursework and skills */
 .course-list {
     margin: 12px 0 0;
