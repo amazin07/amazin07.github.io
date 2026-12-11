@@ -1,61 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta name="viewport" content="width=device_width, initial-scale.0">
         <meta charset="UTF-8">
-        <title>Andrei - Projects</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Projects | Andrei Mazin</title>
+        <meta name="description" content="Projects by Andrei Mazin: a paper trading app, a Toronto bike route planner, an ASL learning app, and other hackathon builds.">
         <script>
             document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
         </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="CSS/style.css">
-        <link rel="stylesheet" href="CSS/projects.css">
-        <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@600&display=swap" rel="stylesheet">
-        <script src="JS/projects.js"></script>
         <script src="JS/theme.js" defer></script>
     </head>
     <body class="page-projects">
-        <nav class="navbar">
-            <ul>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="employment.html">Employment</a></li>
-                <li><a href="projects.html" class="selected-navpage">Projects</a></li>
-            </ul>
-        </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
-        <button class = "homeButton"><a href="index.html">Andrei Mazin</a></button>
-        <div class="container">
-            <div class="projects">
-                <div class="project-item">
-                    <div class="project-header" onclick="toggleProject(this)">
-                        <h2><a href="https://devpost.com/software/deaflingo" target="_blank">Deaflingo</a></h2>
-                        <span class="toggle-arrow">▼</span>
-                    </div>
-                    <div class="project-details">
-                        <p>Duolingo meets sign language—Learning sign language should be more than a Google search, and we've made it possible for just your webcam to recognize your hands and make your technique better. A web app that uses computer vision and machine learning to teach American Sign Language interactively.</p>
-                        <div class="project-links">
-                            <a href="https://devpost.com/software/deaflingo" target="_blank">Devpost</a>
-                            <a href="https://github.com/MHS-Math-Club/Deaflingo" target="_blank">GitHub</a>
+        <header class="site-header">
+            <a class="site-name" href="index.html">Andrei Mazin</a>
+            <nav class="navbar" aria-label="Main">
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html" class="selected-navpage" aria-current="page">Projects</a></li>
+                    <li><a href="awards.html">Awards</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
+        </header>
+        <main class="container">
+            <h1 class="page-title">Projects</h1>
+            <p class="page-intro">Things I have built with teams, mostly over a weekend at a hackathon. Newest first.</p>
+
+            <section class="section" aria-label="Projects">
+                <div class="card-list">
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Paper Trading App</h3>
+                            <span class="card-date">Fall 2026</span>
                         </div>
-                    </div>
-                </div>
-                
-                <div class="project-item">
-                    <div class="project-header" onclick="toggleProject(this)">
-                        <h2><a href="https://devpost.com/software/speechtree?ref_content=my-projects-tab&ref_feature=my_projects" target="_blank">SpeechTree</a></h2>
-                        <span class="toggle-arrow">▼</span>
-                    </div>
-                    <div class="project-details">
-                        <p>Real-time speech therapy through immediate haptic feedback. A mobile app that provides live coaching for improved speech patterns, analytics on speaking habits, and progress tracking to help users eliminate filler words and enhance their communication skills.</p>
-                        <div class="project-links">
-                            <a href="https://devpost.com/software/speechtree?ref_content=my-projects-tab&ref_feature=my_projects" target="_blank">Devpost</a>
-                            <a href="https://github.com/tanish787/YHack-2026" target="_blank">GitHub</a>
+                        <p class="card-sub">CSC207 Software Design, University of Toronto · team of four</p>
+                        <p class="card-text">A desktop app for practising investing in real stocks with $100,000 of pretend money, built with Clean Architecture. My part:</p>
+                        <ul class="card-points">
+                            <li>The market-data layer: Finnhub and Twelve Data clients behind one gateway, with automatic fallback between providers and caching that keeps the app inside the free-tier rate limits.</li>
+                            <li>The Stock Detail screen, with a live quote, company profile, and a price chart over 1-month, 6-month, and 1-year ranges.</li>
+                            <li>ArchUnit tests that enforce the Clean Architecture rules, plus a CI rule requiring every line of the entities and use cases to be covered by tests.</li>
+                            <li>Sell commissions and the daily profit-and-loss logic, and a keyboard and screen-reader accessibility pass over every screen.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Built with">
+                            <li>Java 17</li>
+                            <li>Swing</li>
+                            <li>SQLite</li>
+                            <li>Maven</li>
+                            <li>ArchUnit</li>
+                            <li>GitHub Actions</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://github.com/EfrenMedina/team-project" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>BikeBetter</h3>
+                            <span class="card-date">Sep 2026</span>
+                        </div>
+                        <p class="card-sub">Future Legends UofT 2026 · team of four</p>
+                        <p class="card-text">A Toronto cycling route planner that compares the fastest route with one chosen for the rider's experience level. It routes over a downtown street graph from OpenStreetMap (about 12,300 nodes and 29,200 edges), weighing distance, bike-lane quality, and nearby cyclist collisions from the city's 2006–2026 collision records. It also includes a bike rental marketplace with theft reporting.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>JavaScript</li>
+                            <li>Leaflet</li>
+                            <li>OSMnx</li>
+                            <li>NetworkX</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://devpost.com/software/bike-better" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/amazin07/Better-Bike" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>SpeechTree</h3>
+                            <span class="card-date">Mar 2026</span>
+                        </div>
+                        <p class="card-sub">YHack Spring 2026 · team of three</p>
+                        <p class="card-text">A mobile speech coach. It listens while you talk and gives a haptic buzz the moment you use a filler word, then follows up with AI feedback and session analytics so you can track your speaking habits over time.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>React Native</li>
+                            <li>Swift</li>
+                            <li>AssemblyAI</li>
+                            <li>Firebase</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://devpost.com/software/speechtree" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/tanish787/YHack-2026" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>The Circular Network</h3>
+                            <span class="card-date">Feb 2026</span>
+                        </div>
+                        <p class="card-sub">ConsulTech 2026 · team of five</p>
+                        <p class="badge">Winner, ConsulTech 2026</p>
+                        <p class="card-text">ConsulTech is a week-long hackathon and case competition run by 180 Degrees Consulting and GDG UTM, where teams deliver a strategy case and a working prototype for a nonprofit. Ours was a member platform for the Circular Innovation Council, built to improve member retention: a company dashboard, a member directory, listings for resources and events, Gemini-powered recommendations, and loyalty tiers that grow with membership.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>Node.js</li>
+                            <li>Firebase</li>
+                            <li>Gemini API</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://devpost.com/software/the-circular-network" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/tanish787/ConsulTech-Solution" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Campus Connect</h3>
+                            <span class="card-date">Nov 2024</span>
+                        </div>
+                        <p class="card-sub">Hack K-State 2024 · team of three</p>
+                        <p class="badge">MLH Best Use of Auth0</p>
+                        <p class="card-text">An Android app that shows what the students around you are listening to on Spotify in real time, along with a custom status and how far away they are, so you can find people through shared music.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>Kotlin</li>
+                            <li>Android</li>
+                            <li>Flask</li>
+                            <li>Spotify API</li>
+                            <li>Auth0</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://devpost.com/software/campus-connect-hd2jw6" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/Greasytugboat6/Sonic-Sync" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Deaflingo</h3>
+                            <span class="card-date">Apr 2024</span>
+                        </div>
+                        <p class="card-sub">HackKU 2024 · team of four</p>
+                        <p class="badge">3rd place, themed track</p>
+                        <p class="card-text">Duolingo meets sign language: a web app that teaches American Sign Language interactively, using your webcam to recognize your hand shapes and correct your technique. I worked mainly on the front end. The demo video has nearly 200,000 views on YouTube.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>JavaScript</li>
+                            <li>HTML/CSS</li>
+                            <li>Flask</li>
+                            <li>TensorFlow</li>
+                            <li>MediaPipe</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://www.youtube.com/watch?v=7jd46k0xQxo" target="_blank" rel="noopener noreferrer">Demo video</a>
+                            <a href="https://devpost.com/software/deaflingo" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/MarkOfUs/Deaflingo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>BeatFlow</h3>
+                            <span class="card-date">Nov 2023</span>
+                        </div>
+                        <p class="card-sub">Hack K-State 2023 · team of four</p>
+                        <p class="badge">Best Use of Google Cloud</p>
+                        <p class="card-text">A running companion that reads your phone's accelerometer to work out your cadence, then plays Spotify tracks whose energy matches your pace. I worked on the backend.</p>
+                        <ul class="tags" aria-label="Built with">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>JavaScript</li>
+                            <li>Spotify API</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://devpost.com/software/beatflow" target="_blank" rel="noopener noreferrer">Devpost</a>
+                            <a href="https://github.com/MarkOfUs/BeatFlow" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
                 </div>
-            </div>
-        </div>
+            </section>
+        </main>
     </body>
 </html>
