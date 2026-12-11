@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Experience | Andrei Mazin</title>
+        <meta name="description" content="Andrei Mazin's education, coursework, research and work experience, and skills.">
+        <script>
+            document.documentElement.dataset.theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.style.colorScheme = document.documentElement.dataset.theme;
+        </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/style.css">
+        <script src="JS/theme.js" defer></script>
+    </head>
+    <body class="page-experience">
+        <header class="site-header">
+            <a class="site-name" href="index.html">Andrei Mazin</a>
+            <nav class="navbar" aria-label="Main">
+                <ul>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="experience.html" class="selected-navpage" aria-current="page">Experience</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="awards.html">Awards</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" onclick="toggleTheme()"><span>🌙</span></button>
+        </header>
+        <main class="container">
+            <h1 class="page-title">Experience</h1>
+            <p class="page-intro">Second-year Mathematics and Computer Science student at the University of Toronto. Before that I took university courses, graded, and did research at Kansas State while in high school.</p>
+
+            <section class="section" id="work">
+                <h2 class="section-title">Work</h2>
+                <div class="card-list">
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Undergraduate Mathematics Researcher</h3>
+                            <span class="card-date">May 2026 – Present</span>
+                        </div>
+                        <p class="card-sub">Computational Knot Theory</p>
+                        <p class="card-text">Developed computational tools for Khovanov–Rozansky homology of knots beyond the shortcut torus case, credited in a Fields Institute seminar talk. <a href="research.html">More on the research page.</a></p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Undergraduate AI Researcher</h3>
+                            <span class="card-date">Spring 2024 – Spring 2025</span>
+                        </div>
+                        <p class="card-sub">Kansas State University</p>
+                        <p class="card-text">Co-authored a machine learning paper on crash severity, accepted to the ASCE 2026 Transportation Conference.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Mathematics Grader</h3>
+                            <span class="card-date">Fall 2023 – Spring 2025</span>
+                        </div>
+                        <p class="card-sub">Kansas State University</p>
+                        <p class="card-text">Graded coursework in Discrete Mathematics, Differential Equations, and Matrix Theory.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="education">
+                <h2 class="section-title">Education</h2>
+                <div class="card-list">
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>University of Toronto</h3>
+                            <span class="card-date">Sep 2025 – Present</span>
+                        </div>
+                        <p class="card-sub">Mathematics and Computer Science, Year 2</p>
+                        <p class="label">Coursework</p>
+                        <ul class="course-list">
+                            <li>MAT157, MAT257: Analysis I and II</li>
+                            <li>MAT240, MAT247: Algebra I and II</li>
+                            <li>MAT327: Introduction to Topology</li>
+                            <li>MAT344: Introduction to Combinatorics</li>
+                            <li>STA257: Probability and Statistics I</li>
+                            <li>CSC148: Introduction to Computer Science</li>
+                            <li>CSC207: Software Design</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-head">
+                            <h3>Manhattan High School</h3>
+                            <span class="card-date">Graduated Spring 2025</span>
+                        </div>
+                        <p class="card-sub">Manhattan, Kansas, with dual-enrollment courses at Kansas State University</p>
+                        <p class="label">Kansas State coursework</p>
+                        <ul class="course-list">
+                            <li>CIS 532: Introduction to Deep Learning</li>
+                            <li>CIS 575: Introduction to Algorithm Analysis</li>
+                            <li>CIS 300: Data and Program Structures</li>
+                            <li>CIS 301: Logical Foundations of Programming</li>
+                            <li>MATH 350, 351: Honors Calculus 3 and Linear Algebra</li>
+                            <li>MATH 510: Discrete Mathematics</li>
+                            <li>MATH 723: Complex Functions</li>
+                            <li>MATH 770: Topology/Geometry I</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <h2 class="section-title">Skills</h2>
+                <div class="card">
+                    <dl class="skill-list">
+                        <div>
+                            <dt>Programming</dt>
+                            <dd>Python, Java, JavaScript, C++, C#</dd>
+                        </div>
+                        <div>
+                            <dt>Tools</dt>
+                            <dd>SageMath, Flask, Git, LaTeX</dd>
+                        </div>
+                        <div>
+                            <dt>Languages</dt>
+                            <dd>English and Russian (fluent)</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
