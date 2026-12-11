@@ -13,9 +13,9 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Chelsea+Market&family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="CSS/style.css?v=5">
-        <script src="JS/theme.js?v=5" defer></script>
-        <script src="JS/more.js?v=5" defer></script>
+        <link rel="stylesheet" href="CSS/style.css?v=6">
+        <script src="JS/theme.js?v=6" defer></script>
+        <script src="JS/more.js?v=6" defer></script>
     </head>
     <body class="page-projects">
         <header class="site-header">
@@ -32,11 +32,11 @@
         </header>
         <main class="container">
             <h1 class="page-title">Projects</h1>
-            <p class="page-intro">Things I have built with teams, mostly over a weekend at a hackathon. Newest first.</p>
+            <p class="page-intro">Things I have built with teams, mostly over a weekend at a hackathon. Three highlights first, with the rest one click away.</p>
 
             <section class="section" aria-label="Projects">
                 <div class="card-list">
-                    <article class="card">
+                    <article class="card" id="paper-trading">
                         <div class="card-head">
                             <h3>Paper Trading App</h3>
                             <span class="card-date">Fall 2026</span>
@@ -47,7 +47,7 @@
                             <div class="links">
                                 <a href="https://github.com/EfrenMedina/team-project" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-paper-trading"><span class="more-toggle-label">See more</span></button>
+                            <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-paper-trading"><span class="more-toggle-label">Details</span></button>
                         </div>
                         <div class="more" id="more-paper-trading">
                             <div class="more-inner">
@@ -70,7 +70,7 @@
                         </div>
                     </article>
 
-                    <article class="card">
+                    <article class="card" id="bikebetter">
                         <div class="card-head">
                             <h3>BikeBetter</h3>
                             <span class="card-date">Sep 2026</span>
@@ -82,7 +82,7 @@
                                 <a href="https://devpost.com/software/bike-better" target="_blank" rel="noopener noreferrer">Devpost</a>
                                 <a href="https://github.com/amazin07/Better-Bike" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-bikebetter"><span class="more-toggle-label">See more</span></button>
+                            <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-bikebetter"><span class="more-toggle-label">Details</span></button>
                         </div>
                         <div class="more" id="more-bikebetter">
                             <div class="more-inner">
@@ -99,92 +99,7 @@
                         </div>
                     </article>
 
-                    <article class="card">
-                        <div class="card-head">
-                            <h3>SpeechTree</h3>
-                            <span class="card-date">Mar 2026</span>
-                        </div>
-                        <p class="card-sub">YHack Spring 2026 · team of three</p>
-                        <p class="card-text">A mobile speech coach that gives a haptic buzz the moment you use a filler word.</p>
-                        <div class="card-actions">
-                            <div class="links">
-                                <a href="https://devpost.com/software/speechtree" target="_blank" rel="noopener noreferrer">Devpost</a>
-                                <a href="https://github.com/tanish787/YHack-2026" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-speechtree"><span class="more-toggle-label">See more</span></button>
-                        </div>
-                        <div class="more" id="more-speechtree">
-                            <div class="more-inner">
-                                <p class="card-text">It listens while you talk, then follows up with AI feedback and session analytics so you can track your speaking habits over time.</p>
-                                <ul class="tags" aria-label="Built with">
-                                    <li>React Native</li>
-                                    <li>Swift</li>
-                                    <li>AssemblyAI</li>
-                                    <li>Firebase</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-head">
-                            <h3>The Circular Network</h3>
-                            <span class="card-date">Feb 2026</span>
-                        </div>
-                        <p class="card-sub">ConsulTech 2026 · team of five</p>
-                        <p class="badge">Winner, ConsulTech 2026</p>
-                        <p class="card-text">A member platform for the Circular Innovation Council, built to improve member retention.</p>
-                        <div class="card-actions">
-                            <div class="links">
-                                <a href="https://devpost.com/software/the-circular-network" target="_blank" rel="noopener noreferrer">Devpost</a>
-                                <a href="https://github.com/tanish787/ConsulTech-Solution" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-circular-network"><span class="more-toggle-label">See more</span></button>
-                        </div>
-                        <div class="more" id="more-circular-network">
-                            <div class="more-inner">
-                                <p class="card-text">ConsulTech is a week-long hackathon and case competition run by 180 Degrees Consulting and GDG UTM, where teams deliver a strategy case and a working prototype for a nonprofit. Ours gave members a company dashboard, a member directory, listings for resources and events, Gemini-powered recommendations, and loyalty tiers that grow with membership.</p>
-                                <ul class="tags" aria-label="Built with">
-                                    <li>React</li>
-                                    <li>TypeScript</li>
-                                    <li>Node.js</li>
-                                    <li>Firebase</li>
-                                    <li>Gemini API</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-head">
-                            <h3>Campus Connect</h3>
-                            <span class="card-date">Nov 2024</span>
-                        </div>
-                        <p class="card-sub">Hack K-State 2024 · team of three</p>
-                        <p class="badge">MLH Best Use of Auth0</p>
-                        <p class="card-text">An Android app that shows what the students around you are listening to on Spotify in real time.</p>
-                        <div class="card-actions">
-                            <div class="links">
-                                <a href="https://devpost.com/software/campus-connect-hd2jw6" target="_blank" rel="noopener noreferrer">Devpost</a>
-                                <a href="https://github.com/Greasytugboat6/Sonic-Sync" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-campus-connect"><span class="more-toggle-label">See more</span></button>
-                        </div>
-                        <div class="more" id="more-campus-connect">
-                            <div class="more-inner">
-                                <p class="card-text">Each person appears with a custom status and how far away they are, so you can find people through shared music. The app is a Kotlin WebView with a foreground service that talks to a Flask server, which handles the Spotify API and Auth0 sign-in.</p>
-                                <ul class="tags" aria-label="Built with">
-                                    <li>Kotlin</li>
-                                    <li>Android</li>
-                                    <li>Flask</li>
-                                    <li>Spotify API</li>
-                                    <li>Auth0</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card">
+                    <article class="card" id="deaflingo">
                         <div class="card-head">
                             <h3>Deaflingo</h3>
                             <span class="card-date">Apr 2024</span>
@@ -198,7 +113,7 @@
                                 <a href="https://devpost.com/software/deaflingo" target="_blank" rel="noopener noreferrer">Devpost</a>
                                 <a href="https://github.com/MarkOfUs/Deaflingo" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-deaflingo"><span class="more-toggle-label">See more</span></button>
+                            <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-deaflingo"><span class="more-toggle-label">Details</span></button>
                         </div>
                         <div class="more" id="more-deaflingo">
                             <div class="more-inner">
@@ -213,34 +128,127 @@
                             </div>
                         </div>
                     </article>
+                </div>
+                <div class="more-row">
+                    <button class="more-toggle more-toggle--block" type="button" data-more-toggle data-more-label="See 4 more projects" data-less-label="Show fewer projects" aria-expanded="false" aria-controls="more-projects"><span class="more-toggle-label">See 4 more projects</span></button>
+                </div>
+                <div class="more" id="more-projects">
+                    <div class="more-inner more-inner--cards">
+                        <div class="card-list card-list--more">
+                            <article class="card" id="speechtree">
+                                <div class="card-head">
+                                    <h3>SpeechTree</h3>
+                                    <span class="card-date">Mar 2026</span>
+                                </div>
+                                <p class="card-sub">YHack Spring 2026 · team of three</p>
+                                <p class="card-text">A mobile speech coach that gives a haptic buzz the moment you use a filler word.</p>
+                                <div class="card-actions">
+                                    <div class="links">
+                                        <a href="https://devpost.com/software/speechtree" target="_blank" rel="noopener noreferrer">Devpost</a>
+                                        <a href="https://github.com/tanish787/YHack-2026" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                    </div>
+                                    <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-speechtree"><span class="more-toggle-label">Details</span></button>
+                                </div>
+                                <div class="more" id="more-speechtree">
+                                    <div class="more-inner">
+                                        <p class="card-text">It listens while you talk, then follows up with AI feedback and session analytics so you can track your speaking habits over time.</p>
+                                        <ul class="tags" aria-label="Built with">
+                                            <li>React Native</li>
+                                            <li>Swift</li>
+                                            <li>AssemblyAI</li>
+                                            <li>Firebase</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </article>
 
-                    <article class="card">
-                        <div class="card-head">
-                            <h3>BeatFlow</h3>
-                            <span class="card-date">Nov 2023</span>
+                            <article class="card" id="circular-network">
+                                <div class="card-head">
+                                    <h3>The Circular Network</h3>
+                                    <span class="card-date">Feb 2026</span>
+                                </div>
+                                <p class="card-sub">ConsulTech 2026 · team of five</p>
+                                <p class="badge">Winner, ConsulTech 2026</p>
+                                <p class="card-text">A member platform for the Circular Innovation Council, built to improve member retention.</p>
+                                <div class="card-actions">
+                                    <div class="links">
+                                        <a href="https://devpost.com/software/the-circular-network" target="_blank" rel="noopener noreferrer">Devpost</a>
+                                        <a href="https://github.com/tanish787/ConsulTech-Solution" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                    </div>
+                                    <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-circular-network"><span class="more-toggle-label">Details</span></button>
+                                </div>
+                                <div class="more" id="more-circular-network">
+                                    <div class="more-inner">
+                                        <p class="card-text">ConsulTech is a week-long hackathon and case competition run by 180 Degrees Consulting and GDG UTM, where teams deliver a strategy case and a working prototype for a nonprofit. Ours gave members a company dashboard, a member directory, listings for resources and events, Gemini-powered recommendations, and loyalty tiers that grow with membership.</p>
+                                        <ul class="tags" aria-label="Built with">
+                                            <li>React</li>
+                                            <li>TypeScript</li>
+                                            <li>Node.js</li>
+                                            <li>Firebase</li>
+                                            <li>Gemini API</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card" id="campus-connect">
+                                <div class="card-head">
+                                    <h3>Campus Connect</h3>
+                                    <span class="card-date">Nov 2024</span>
+                                </div>
+                                <p class="card-sub">Hack K-State 2024 · team of three</p>
+                                <p class="badge">MLH Best Use of Auth0</p>
+                                <p class="card-text">An Android app that shows what the students around you are listening to on Spotify in real time.</p>
+                                <div class="card-actions">
+                                    <div class="links">
+                                        <a href="https://devpost.com/software/campus-connect-hd2jw6" target="_blank" rel="noopener noreferrer">Devpost</a>
+                                        <a href="https://github.com/Greasytugboat6/Sonic-Sync" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                    </div>
+                                    <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-campus-connect"><span class="more-toggle-label">Details</span></button>
+                                </div>
+                                <div class="more" id="more-campus-connect">
+                                    <div class="more-inner">
+                                        <p class="card-text">Each person appears with a custom status and how far away they are, so you can find people through shared music. The app is a Kotlin WebView with a foreground service that talks to a Flask server, which handles the Spotify API and Auth0 sign-in.</p>
+                                        <ul class="tags" aria-label="Built with">
+                                            <li>Kotlin</li>
+                                            <li>Android</li>
+                                            <li>Flask</li>
+                                            <li>Spotify API</li>
+                                            <li>Auth0</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="card" id="beatflow">
+                                <div class="card-head">
+                                    <h3>BeatFlow</h3>
+                                    <span class="card-date">Nov 2023</span>
+                                </div>
+                                <p class="card-sub">Hack K-State 2023 · team of four</p>
+                                <p class="badge">Best Use of Google Cloud</p>
+                                <p class="card-text">A running companion that plays Spotify tracks matched to your pace.</p>
+                                <div class="card-actions">
+                                    <div class="links">
+                                        <a href="https://devpost.com/software/beatflow" target="_blank" rel="noopener noreferrer">Devpost</a>
+                                        <a href="https://github.com/MarkOfUs/BeatFlow" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                    </div>
+                                    <button class="more-toggle" type="button" data-more-toggle data-more-label="Details" data-less-label="Hide details" aria-expanded="false" aria-controls="more-beatflow"><span class="more-toggle-label">Details</span></button>
+                                </div>
+                                <div class="more" id="more-beatflow">
+                                    <div class="more-inner">
+                                        <p class="card-text">It reads your phone's accelerometer to work out your cadence, then picks higher or lower energy tracks to match your steps per minute. I worked on the backend.</p>
+                                        <ul class="tags" aria-label="Built with">
+                                            <li>Python</li>
+                                            <li>Flask</li>
+                                            <li>JavaScript</li>
+                                            <li>Spotify API</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </article>
                         </div>
-                        <p class="card-sub">Hack K-State 2023 · team of four</p>
-                        <p class="badge">Best Use of Google Cloud</p>
-                        <p class="card-text">A running companion that plays Spotify tracks matched to your pace.</p>
-                        <div class="card-actions">
-                            <div class="links">
-                                <a href="https://devpost.com/software/beatflow" target="_blank" rel="noopener noreferrer">Devpost</a>
-                                <a href="https://github.com/MarkOfUs/BeatFlow" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </div>
-                            <button class="more-toggle" type="button" data-more-toggle aria-expanded="false" aria-controls="more-beatflow"><span class="more-toggle-label">See more</span></button>
-                        </div>
-                        <div class="more" id="more-beatflow">
-                            <div class="more-inner">
-                                <p class="card-text">It reads your phone's accelerometer to work out your cadence, then picks higher or lower energy tracks to match your steps per minute. I worked on the backend.</p>
-                                <ul class="tags" aria-label="Built with">
-                                    <li>Python</li>
-                                    <li>Flask</li>
-                                    <li>JavaScript</li>
-                                    <li>Spotify API</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
+                    </div>
                 </div>
             </section>
         </main>

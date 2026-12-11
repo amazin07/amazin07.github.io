@@ -422,6 +422,45 @@ button:focus-visible {
     overflow: hidden;
 }
 
+/* Page-level version: a centered pill that reveals the rest of a card list. */
+.more-row {
+    display: none;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+.js .more-row {
+    display: flex;
+}
+
+.more-toggle--block {
+    min-height: 46px;
+    margin: 0;
+    padding: 0 24px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent-soft);
+    transition: border-color 0.2s ease;
+}
+
+.more-toggle--block:hover {
+    border-color: var(--accent-strong);
+}
+
+/* Room for the cards' hover shadows, which the clipping would otherwise cut. */
+.more-inner--cards {
+    margin: 0 -16px;
+}
+
+.card-list--more {
+    padding: 18px 16px 20px;
+}
+
+/* Cards can be linked to directly, e.g. projects.html#deaflingo */
+.card[id] {
+    scroll-margin-top: 16px;
+}
+
 /* Closed regions stay out of the tab order and the accessibility tree. */
 .js .more:not(.is-open) .more-inner {
     visibility: hidden;
